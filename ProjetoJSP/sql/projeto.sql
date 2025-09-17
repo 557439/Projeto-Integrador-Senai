@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS projetoloja_db;
+USE projetoloja_db;
+
+CREATE TABLE clientes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL
+);
